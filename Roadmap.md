@@ -2,9 +2,9 @@
 * [x] Coding Style
   * [x] eslint
   * [x] prettier
-  * [x] editorconfg
+  * [x] .editorconfg
   * [x] [stylelint](https://github.com/stylelint/stylelint-config-standard)
-* [x] Filter unnessary file from git: .gitigonre
+* [x] Filter unnecessary file from git: .gitigonre
 * [x] dev server
   * [x] Koa
   * [x] ~~HTTPS / HTTP2~~ `TBD if SSR`
@@ -24,8 +24,9 @@
 * [x] Mapping bundle.js pc to Source map
 * [x] Babel 7
   * [x] decorator symbol
-  * [x] babel-plugin-transform-class-properties: writing react compnent using es6 class
+  * [x] babel-plugin-transform-class-properties: writing react component using es6 class
   * [x] auto add polyfill: preset-env
+  * [x] add @babel/plugin-proposal-object-rest-spread to support object spread syntax
 * [x] Production mode
   * [x] production environment
   * [x] webpack ugilify plugin
@@ -38,7 +39,7 @@
   * [x] [react-redux-router](https://github.com/ReactTraining/react-router/tree/master/packages/react-router-redux) `integrate react-router with redux`
 * [x] [reselect](https://github.com/reactjs/reselect)
 * [x] immutable.js
-* [ ] Redux-saga
+* [x] Redux-saga
 * [ ] Code-splitting
 * [ ] PWA
   * [ ] Offline cache
