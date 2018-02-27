@@ -45,6 +45,10 @@
 * [ ] PWA
   * [ ] Offline cache
   * [ ] Push notification
-
+* [ ] CI/CD
+  * [ ] add travis-ci
+  * [ ] add unit-test
+  * [ ] add e2e test
+  * [ ] integrate [lighthouse](https://github.com/ebidel/lighthouse-ci)
 # Survey list
 * [ ] [Parcel](https://github.com/parcel-bundler/parcel) zero configuration build tool
