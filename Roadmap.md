@@ -40,3 +40,6 @@
 * [x] immutable.js
 * [ ] Redux-saga
 * [ ] Code-splitting
+* [ ] PWA
+  * [ ] Offline cache
+  * [ ] Push notification
