@@ -45,3 +45,6 @@
 * [ ] PWA
   * [ ] Offline cache
   * [ ] Push notification
+
+# Survey list
+* [ ] [Parcel](https://github.com/parcel-bundler/parcel) zero configuration build tool
