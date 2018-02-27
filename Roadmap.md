@@ -52,3 +52,5 @@
   * [ ] integrate [lighthouse](https://github.com/ebidel/lighthouse-ci)
 # Survey list
 * [ ] [Parcel](https://github.com/parcel-bundler/parcel) zero configuration build tool
+* [ ] Webpack 4.0
+  * [ ] code-splitting [1](https://medium.com/webpack/webpack-4-code-splitting-chunk-graph-and-the-splitchunks-optimization-be739a861366)  [2](https://survivejs.com/webpack/building/code-splitting/)  [3](https://webpack.js.org/guides/code-splitting/)
