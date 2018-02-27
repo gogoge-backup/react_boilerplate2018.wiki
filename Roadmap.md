@@ -18,7 +18,7 @@
   * [x] NextCSS
   * [ ] CSS mixin
 * [x] Webpack config separation: common, dev, prod merge by webpack-merge
-  * [x] Replace relative path import by webpack resolve.alias
+  * [x] Replace relative path import by resolve.alias of webpack
 * [x] Separate CSS file from bundle.js
   * [x] ExtractTextPlugin
 * [x] Mapping bundle.js pc to Source map
