@@ -34,6 +34,7 @@
 * [x] Redux
 * [x] [Redux devTool](https://github.com/gaearon/redux-devtools/blob/master/docs/Walkthrough.md)
 * [x] [react-router](https://reacttraining.com/react-router/web/example/no-match)
+  * [x] [react-redux-router](https://github.com/ReactTraining/react-router/tree/master/packages/react-router-redux) `integrate react-router with redux`
 * [x] [reselect](https://github.com/reactjs/reselect)
 * [x] immutable.js
 * [ ] Redux-saga
