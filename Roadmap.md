@@ -19,6 +19,7 @@
   * [ ] CSS mixin
 * [x] Webpack config separation: common, dev, prod merge by webpack-merge
   * [x] Replace relative path import by resolve.alias of webpack
+* [x] Webpack monitor to monitor build result ( bundle size, recommend solution ...etc, )
 * [x] Separate CSS file from bundle.js
   * [x] ExtractTextPlugin
 * [x] Mapping bundle.js pc to Source map
