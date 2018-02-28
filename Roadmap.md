@@ -41,7 +41,8 @@
 * [x] [reselect](https://github.com/reactjs/reselect)
 * [x] immutable.js
 * [x] Redux-saga
-* [ ] Code-splitting
+* [x] Code-splitting
+  * [x] separate vendor module from bundle
 * [ ] PWA
   * [ ] Offline cache
   * [ ] Push notification
