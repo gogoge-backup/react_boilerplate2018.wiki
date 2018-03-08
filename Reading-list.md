@@ -19,7 +19,7 @@ https://zoumiaojiang.com/article/what-is-real-webpack-plugin/
 ---
 ### React 16
 https://medium.com/dailyjs/reacts-%EF%B8%8F-new-context-api-70c9fe01596b
-
+https://auth0.com/blog/time-slice-suspense-react16/
 ---
 ### machine-learning/crash-course
 https://developers.google.com/machine-learning/crash-course/ml-intro
